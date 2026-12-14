@@ -43,11 +43,11 @@
     },
     {
       "name": "QER App Portal (Chrome, API Server)",
-      "type": "chrome",
+      "type": "pwa-chrome",
       "request": "launch",
-      "port": 9230,
+      "userDataDir": true,
       "sourceMaps": true,
-      "url": "http://localhost:8182/html/qer-app-portal/",
+      "url": "http://localhost:4200/",
       "webRoot": "${workspaceFolder}/projects/qer-app-portal",
       "sourceMapPathOverrides": {
         "webpack:///./*": "${webRoot}/*",
