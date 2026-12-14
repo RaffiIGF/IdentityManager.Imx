@@ -1,0 +1,14 @@
+{
+  "/ApiServer": {
+    "target": "http://iams01",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug",
+    "cookieDomainRewrite": {
+      "iams01": "localhost"
+    },
+    "cookiePathRewrite": {
+      "*": "/; SameSite=Lax"
+    }
+  }
+}
